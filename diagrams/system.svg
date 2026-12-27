@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" font-family="sans-serif" font-size="13">
+<rect width="840" height="340" fill="#fff"/><defs><marker id="a" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0,0L8,4L0,8z"/></marker></defs>
+<path d="M205 20V310" stroke="#c00" stroke-width="2" stroke-dasharray="7 5"/><text x="215" y="328" text-anchor="middle" fill="#c00">Граница доверия: браузер | сервер</text>
+<line x1="85" y1="80" x2="95" y2="150" stroke="#000" marker-end="url(#a)"/>
+<line x1="160" y1="175.0" x2="240" y2="175.0" stroke="#000" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="350" y1="175.0" x2="420" y2="175.0" stroke="#000" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="550" y1="175.0" x2="640" y2="85.0" stroke="#000" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="550" y1="175.0" x2="640" y2="175.0" stroke="#000" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="550" y1="175.0" x2="640" y2="265.0" stroke="#000" marker-end="url(#a)"/>
+<rect x="30" y="150" width="130" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="95.0" y="180" text-anchor="middle">Браузер</text>
+<rect x="240" y="150" width="110" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="295.0" y="180" text-anchor="middle">API</text>
+<rect x="420" y="150" width="130" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="485.0" y="180" text-anchor="middle">Приложение</text>
+<rect x="640" y="60" width="170" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="725.0" y="90" text-anchor="middle">База отчётов</text>
+<rect x="640" y="150" width="170" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="725.0" y="180" text-anchor="middle">Файловое хранилище</text>
+<rect x="640" y="240" width="170" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="725.0" y="270" text-anchor="middle">Журнал</text>
+<rect x="20" y="30" width="165" height="50" rx="6" fill="#eef4ff" stroke="#345"/><text x="102.5" y="60" text-anchor="middle">Студент · Преподаватель</text>
+<text x="102" y="98" text-anchor="middle">· Администратор</text></svg>

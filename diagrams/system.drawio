@@ -1,0 +1,18 @@
+<mxfile><diagram name="system"><mxGraphModel><root><mxCell id="0"/><mxCell id="1" parent="0"/>
+<mxCell id="br" value="Браузер" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="30" y="150" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="api" value="API" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="240" y="150" width="110" height="50" as="geometry"/></mxCell>
+<mxCell id="app" value="Приложение" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="420" y="150" width="130" height="50" as="geometry"/></mxCell>
+<mxCell id="db" value="База отчётов" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="640" y="60" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="fs" value="Файловое хранилище" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="640" y="150" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="log" value="Журнал" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="640" y="240" width="170" height="50" as="geometry"/></mxCell>
+<mxCell id="roles" value="Студент · Преподаватель" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1"><mxGeometry x="20" y="30" width="165" height="50" as="geometry"/></mxCell>
+<mxCell id="adm" value="· Администратор" style="text;html=1;align=center;" vertex="1" parent="1"><mxGeometry x="20" y="82" width="165" height="20" as="geometry"/></mxCell>
+<mxCell id="tb" value="Граница доверия: браузер | сервер" style="text;html=1;align=center;fontColor=#cc0000;" vertex="1" parent="1"><mxGeometry x="90" y="305" width="250" height="25" as="geometry"/></mxCell>
+<mxCell id="tl" style="endArrow=none;dashed=1;strokeColor=#cc0000;" edge="1" parent="1"><mxGeometry relative="1" as="geometry"><mxPoint x="215" y="20" as="sourcePoint"/><mxPoint x="215" y="300" as="targetPoint"/></mxGeometry></mxCell>
+<mxCell id="e0" value="" style="endArrow=classic;html=1;" edge="1" parent="1" source="roles" target="br"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e1" value="запрос / ответ" style="endArrow=classic;html=1;startArrow=classic;" edge="1" parent="1" source="br" target="api"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e2" value="" style="endArrow=classic;html=1;startArrow=classic;" edge="1" parent="1" source="api" target="app"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e3" value="" style="endArrow=classic;html=1;startArrow=classic;" edge="1" parent="1" source="app" target="db"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e4" value="" style="endArrow=classic;html=1;startArrow=classic;" edge="1" parent="1" source="app" target="fs"><mxGeometry relative="1" as="geometry"/></mxCell>
+<mxCell id="e5" value="" style="endArrow=classic;html=1;" edge="1" parent="1" source="app" target="log"><mxGeometry relative="1" as="geometry"/></mxCell>
+</root></mxGraphModel></diagram></mxfile>
